@@ -17,6 +17,8 @@ import lPeach from './photos/lot-peach.jpg';
 import lPassion from './photos/eva-passion-ai.jpg';
 import type { Lang } from './data';
 import dr_miswak from './photos/dr-miswak.jpg';
+import cleoGold from './photos/cleopatra-gold.jpg';
+import cleoBlue from './photos/cleopatra-blue.jpg';
 import dr_musk from './photos/dr-musk.jpg';
 import dr_fantasy from './photos/dr-fantasy.jpg';
 import dr_golden from './photos/dr-golden.jpg';
@@ -93,6 +95,8 @@ const DRPACKS: Record<string, Pack> = {
 };
 export const PACKS: Record<string, Pack> = {
     ...ORGA, ...LOTION, ...DRPACKS,
+    'face-22': { photo: cleoGold, name: 'R&B Cleopatra Marine Collagen Anti-Wrinkle Cream 250 g, gold box', front: 'R&B · CLEOPATRA · MARINE COLLAGEN · Anti-Wrinkle Cream · 250 gm', kind: 'own' },
+    'face-19': { photo: cleoBlue, name: 'R&B Cleopatra Marine Collagen Anti-Wrinkle Cream 250 g, blue box', front: 'R&B · CLEOPATRA · MARINE COLLAGEN · Anti-Wrinkle Cream · 250 gm', kind: 'own' },
     'oral-01': { photo: dr_miswak, name: 'Dabur Miswak Original Herbal Toothpaste', front: 'Dabur Miswak Original Herbal Toothpaste', kind: 'ai' },
     'body-06': { ...HONEY, kind: 'own' }, 'body-09': HONEY, 'body-07': HONEY,
     'body-10': { ...GLYC, kind: 'own' }, 'body-05': GLYC, 'eva-glyc-25': GLYC,

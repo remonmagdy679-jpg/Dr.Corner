@@ -11,6 +11,9 @@ import { LANDING_IDS } from './landing/ids';
 // The long product landing pages load only when a guest opens one, so the first screen stays light.
 const MiswakLanding = lazy(() => import('./miswak/Landing').then((m) => ({ default: m.MiswakLanding })));
 const Landing = lazy(() => import('./landing/Landing').then((m) => ({ default: m.Landing })));
+const CleopatraLanding = lazy(() => import('./cleopatra/Landing').then((m) => ({ default: m.CleopatraLanding })));
+// Catalogue items that open the Cleopatra Marine Collagen landing page: gold box and blue box.
+const CLEO: Record<string, 'gold' | 'blue'> = { 'face-22': 'gold', 'face-19': 'blue' };
 import { EVA_COCONUT } from './eva-coconut';
 import { DR, DR_PHOTO_NEW } from './dr-products';
 import { itDeep } from './it-dict';
@@ -179,6 +182,9 @@ export function App() {
         body = p.id === 'oral-01' ? <div className="ph-wrap">
             <button type="button" className="ph-backlink" onClick={backToShop}>← {DETAIL.back[L]}</button>
             <Suspense fallback={<p className="ph-loading" role="status">…</p>}><MiswakLanding lang={L} /></Suspense>
+        </div> : CLEO[p.id] ? <div className="ph-wrap">
+            <button type="button" className="ph-backlink" onClick={backToShop}>← {DETAIL.back[L]}</button>
+            <Suspense fallback={<p className="ph-loading" role="status">…</p>}><CleopatraLanding lang={L} variant={CLEO[p.id]} /></Suspense>
         </div> : LANDING_IDS[p.id] ? <div className="ph-wrap">
             <button type="button" className="ph-backlink" onClick={backToShop}>← {DETAIL.back[L]}</button>
             <Suspense fallback={<p className="ph-loading" role="status">…</p>}><Landing pid={LANDING_IDS[p.id]} lang={L} famTitle={fam ? fam.title : undefined} sizes={fam ? fam.sizes : undefined} /></Suspense>
