@@ -1,51 +1,68 @@
-# R&B Cleopatra Marine Collagen Anti-Wrinkle Cream 250 g (face-22), AIDA draft
-Status: draft, not on the site. Price: [PRICE] to fill in.
-Angles: DE = number/fact · EN = second-person story · PL = question + taxi · CZ = gift · IT = evening ritual
+# R&B Cleopatra Marine Collagen Anti-Wrinkle Cream 250 g (face-22), AIDA v2
+Status: draft, NOT on the site. Placeholders: [PRICE] / [PRICE x2]
+Claims used = only what is printed on the pack side (EN + AR): reduce wrinkles / fine lines / dark circles / dark spots and delay their appearance; firming; skin elasticity.
+Not on the pack photos: ingredient list, directions, expiry. Do not add any until seen.
+Angles: DE facts · EN three scenes · PL taxi question · CZ gift · IT evening ritual
 
-## DE
-A: 250 Gramm. Nicht 50.
-   Ägyptische Anti-Falten-Creme mit Meereskollagen – im großen Tiegel, direkt hier im Resort.
-I: Zu Hause kennen Sie Anti-Falten-Cremes im 50-ml-Tiegel. Cleopatra von der ägyptischen Marke R&B kommt mit 250 g. Laut Packung mit Meereskollagen. Genug für Sie – und für ein Geschenk.
-D: • Was es ist: Anti-Falten-Creme mit Meereskollagen, 250 g.
-   • Wie schnell: Per WhatsApp anfragen, in der Apotheke im Resort abholen. Kein Taxi nach Port Ghalib.
-   • Warum sicher: Lizenzierte Apotheke, Originalware, Preis klar ausgewiesen. Passt etwas nicht, tauschen wir. Ohne Diskussion.
-A: Preis: [PREIS]. Schreiben Sie uns – wir legen sie für Sie zurück.
-   Button: Auf WhatsApp reservieren
+## DE (Angle: Fakten)
+**5 Angaben auf der Packung. 250 g. Ein goldener Karton.**
+Cleopatra Marine Collagen, ägyptische Anti-Falten-Creme von R&B. In der Apotheke direkt im Resort.
+Das steht auf der Packung:
+• **Falten & feine Linien.** Hilft, sie zu reduzieren und ihr Erscheinen zu verzögern.
+• **Augenpartie.** Hilft, dunkle Augenringe zu reduzieren.
+• **Dunkle Flecken.** Hilft, sie zu reduzieren und ihr Erscheinen zu verzögern.
+• **Festere Haut.** Hilft, die Haut zu straffen und ihre Elastizität zu unterstützen.
+• **250 g.** Fünfmal so viel wie ein 50-g-Tiegel. Genug zum Teilen oder Verschenken.
+**Sicher kaufen:** Lizenzierte Apotheke · Originalware · Preis vorher klar · Umtausch ohne Diskussion · Kein Taxi nach Port Ghalib.
+**Fragen:** Ist sie original? Ja, Sie sehen die Packung, bevor Sie zahlen. / Zu teuer? [PREIS] für 250 g. / Anwendung? Fragen Sie uns, wir zeigen Ihnen die Packung.
+**[Preis: PREIS] [Auf WhatsApp reservieren]** · 2 Tiegel, einer als Geschenk: [PREIS x2]
 
-## EN
-A: Day five. You catch your reflection and think: my face needs something.
-I: Sun, salt and dry desert air are hard on skin. R&B Cleopatra Marine Collagen is an Egyptian anti-wrinkle cream with marine collagen, in a generous 250 g jar. Named after the most famous beauty Egypt ever had.
-D: • What it is: anti-wrinkle cream with marine collagen, 250 g.
-   • How fast: message us on WhatsApp, collect it at the pharmacy inside the resort.
-   • Why it's safe: licensed pharmacy, original product, price stated up front. Not right? We exchange it, no questions.
-A: Price: [PRICE]. No surprises.
-   Button: Reserve on WhatsApp
+## EN (Angle: three scenes)
+☀️ **7 a.m. Sunscreen on, hat on, towel over your shoulder.**
+🪞 **Bathroom mirror. The light finds the lines around your eyes.**
+🧳 **And you think: I should have packed something for this.**
+You don't need to. R&B Cleopatra Marine Collagen is an Egyptian anti-wrinkle cream in a 250 g gold box, at the pharmacy inside the resort.
+• **Lines, even the fine ones.** Helps reduce them and delay their appearance.
+• **Around the eyes.** Helps reduce dark circles.
+• **Dark spots.** Helps reduce them and delay their appearance.
+• **A firmer feel.** Helps firm the skin and support its elasticity.
+• **One big jar.** 250 g, enough to share or give.
+**Buy with confidence:** licensed pharmacy · original product · price stated up front · exchange, no questions.
+**FAQ:** Is it original? Yes, you hold the box before you pay. / Pricey? [PRICE] for 250 g. / How to use it? Ask us, we show you the pack.
+**[Price: PRICE] [Reserve on WhatsApp]** · Two jars, one as a gift: [PRICE x2]
 
-## PL
-A: Taksówka do Port Ghalib po jeden krem? Naprawdę?
-   Cleopatra Marine Collagen czeka w aptece na terenie resortu.
-I: Egipski krem przeciwzmarszczkowy marki R&B z kolagenem morskim. Duże opakowanie 250 g, które wystarczy na długo po urlopie.
-D: • Co to jest: krem przeciwzmarszczkowy z kolagenem morskim, 250 g.
-   • Jak szybko: piszesz na WhatsApp, odbierasz w aptece w resorcie.
-   • Dlaczego bezpiecznie: licencjonowana apteka, oryginalny produkt, cena podana z góry. Coś nie pasuje? Wymienimy bez dyskusji.
-A: Cena: [CENA]. Napisz, a odłożymy go dla Ciebie.
-   Przycisk: Zarezerwuj przez WhatsApp
+## PL (Angle: taksówka)
+**Taksówka do Port Ghalib po jeden krem? Nie musisz.**
+Cleopatra Marine Collagen czeka w aptece na terenie resortu. Egipski krem przeciwzmarszczkowy marki R&B, 250 g.
+• **Zmarszczki i drobne linie.** Pomaga je zmniejszać i opóźniać ich pojawianie się.
+• **Okolice oczu.** Pomaga zmniejszać cienie pod oczami.
+• **Przebarwienia.** Pomaga je zmniejszać i opóźniać ich pojawianie się.
+• **Jędrniejsza skóra.** Pomaga ujędrniać skórę i wspiera jej elastyczność.
+• **250 g.** Duże opakowanie, wystarczy dla dwóch.
+**Kupujesz bezpiecznie:** licencjonowana apteka · oryginalny produkt · cena z góry · wymiana bez dyskusji.
+**FAQ:** Czy jest oryginalny? Tak, bierzesz pudełko do ręki, zanim zapłacisz. / Drogo? [CENA] za 250 g. / Jak stosować? Zapytaj, pokażemy opakowanie.
+**[Cena: CENA] [Zarezerwuj na WhatsApp]** · 2 sztuki, jedna w prezencie: [CENA x2]
 
-## CZ
-A: Suvenýr, který nebude sbírat prach na poličce.
-   Egyptský krém Cleopatra s mořským kolagenem. Pro maminku, kamarádku i pro vás.
-I: Zlatá krabička s Kleopatrou a 250 g krému proti vráskám od egyptské značky R&B. Dárek, který se opravdu použije a každé ráno připomene Egypt.
-D: • Co to je: krém proti vráskám s mořským kolagenem, 250 g.
-   • Jak rychle: napíšete na WhatsApp, vyzvednete v lékárně přímo v resortu.
-   • Proč bezpečně: licencovaná lékárna, originální výrobek, jasná cena. Když něco nesedí, vyměníme bez řečí.
-A: Cena: [CENA]. Chcete víc kusů na dárky? Napište počet.
-   Tlačítko: Rezervovat přes WhatsApp
+## CZ (Angle: dárek)
+**Suvenýr, který se opravdu použije.**
+Zlatá krabička s Kleopatrou. Egyptský krém proti vráskám Cleopatra Marine Collagen od R&B, 250 g. Pro maminku, kamarádku i pro vás.
+• **Vrásky a jemné linky.** Pomáhá je omezovat a zpomalovat jejich projev.
+• **Okolí očí.** Pomáhá omezovat tmavé kruhy.
+• **Tmavé skvrny.** Pomáhá je omezovat a zpomalovat jejich projev.
+• **Pevnější pleť.** Pomáhá zpevňovat pokožku a podporuje její pružnost.
+• **250 g.** Velké balení, vystačí i na rozdělení.
+**Bez obav:** licencovaná lékárna · originální výrobek · jasná cena · výměna bez řečí.
+**Časté dotazy:** Je originální? Ano, krabičku držíte v ruce, než zaplatíte. / Drahé? [CENA] za 250 g. / Jak používat? Zeptejte se, ukážeme vám obal.
+**[Cena: CENA] [Rezervovat přes WhatsApp]** · 2 kusy, jeden jako dárek: [CENA x2]
 
-## IT
-A: La sera, dopo il mare. Un gesto di bellezza ispirato a Cleopatra.
-I: La pelle sa ancora di sale e di sole. Prima di cena, un momento tutto per te. R&B Cleopatra Marine Collagen è una crema antirughe egiziana al collagene marino, in una scatola dorata da 250 g.
-D: • Cos'è: crema antirughe al collagene marino, 250 g.
-   • Quanto in fretta: scrivi su WhatsApp e la ritiri in farmacia, dentro il resort.
-   • Perché è sicura: farmacia autorizzata, prodotto originale, prezzo chiaro. Se non va bene, la cambiamo senza discussioni.
-A: Prezzo: [PREZZO]. Te la teniamo da parte.
-   Pulsante: Prenota su WhatsApp
+## IT (Angle: rituale della sera)
+**La sera, dopo il mare. Cinque minuti tutti per te.**
+La pelle sa ancora di sole e di sale. Ti serve un gesto semplice: R&B Cleopatra Marine Collagen, crema antirughe egiziana in una scatola dorata da 250 g, in farmacia dentro il resort.
+• **Rughe e linee sottili.** Aiuta a ridurle e a ritardarne la comparsa.
+• **Contorno occhi.** Aiuta a ridurre le occhiaie.
+• **Macchie scure.** Aiuta a ridurle e a ritardarne la comparsa.
+• **Pelle più compatta.** Aiuta a rassodare la pelle e sostiene la sua elasticità.
+• **250 g.** Una confezione grande, da condividere o regalare.
+**Acquisti tranquilla:** farmacia autorizzata · prodotto originale · prezzo chiaro · cambio senza discussioni.
+**Domande:** È originale? Sì, hai la scatola in mano prima di pagare. / Costa troppo? [PREZZO] per 250 g. / Come si usa? Chiedici, ti mostriamo la confezione.
+**[Prezzo: PREZZO] [Prenota su WhatsApp]** · 2 vasetti, uno in regalo: [PREZZO x2]
